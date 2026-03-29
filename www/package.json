@@ -1,0 +1,50 @@
+{
+  "name": "@tracespace/www",
+  "version": "5.0.0-alpha.0",
+  "description": "tracespace website",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tracespace/tracespace.git",
+    "directory": "www"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite build && vite preview"
+  },
+  "contributors": [
+    "Mike Cousins <mike@cousins.io> (https://mike.cousins.io)"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/tracespace/tracespace/issues"
+  },
+  "homepage": "https://tracespace.io",
+  "dependencies": {
+    "@fontsource/open-sans": "^4.5.13",
+    "@fortawesome/fontawesome-svg-core": "^6.2.1",
+    "@fortawesome/free-solid-svg-icons": "^6.2.1",
+    "@tracespace/core": "workspace:*",
+    "@tracespace/parser": "workspace:*",
+    "@tracespace/plotter": "workspace:*",
+    "@tracespace/renderer": "workspace:*",
+    "hastscript": "^7.2.0",
+    "jotai": "^1.13.0",
+    "json-stringify-pretty-compact": "^4.0.0",
+    "jszip": "^3.10.1",
+    "moo": "^0.5.2",
+    "preact": "^10.11.3",
+    "react": "npm:@preact/compat@^17.1.2",
+    "react-dom": "npm:@preact/compat@^17.1.2",
+    "windicss": "^3.5.6"
+  },
+  "devDependencies": {
+    "@mdx-js/rollup": "^2.2.1",
+    "@types/unist": "^2.0.6",
+    "preact-render-to-string": "^5.2.6",
+    "vite-plugin-ssr": "^0.4.69",
+    "vite-plugin-windicss": "^1.8.10"
+  }
+}

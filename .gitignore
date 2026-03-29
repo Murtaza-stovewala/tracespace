@@ -1,0 +1,9 @@
+node_modules
+dist
+lib
+coverage
+.eslintcache
+*.tsbuildinfo
+*.tgz
+.vscode
+.DS_Store

@@ -1,0 +1,6 @@
+# prettier ignore
+.vscode
+pnpm-lock.yaml
+dist
+lib
+coverage

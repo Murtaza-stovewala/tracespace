@@ -1,0 +1,58 @@
+{
+  "name": "@tracespace/cli",
+  "publishConfig": {
+    "access": "public"
+  },
+  "version": "5.0.0-alpha.0",
+  "description": "Use Gerber/drill files to render a PCB to SVG from the command line.",
+  "bin": {
+    "tracespace": "./bin/cli.js"
+  },
+  "types": "lib/index.d.ts",
+  "exports": {
+    "types": "./lib/index.d.ts",
+    "source": "./src/index.ts",
+    "import": "./dist/tracespace-cli.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "lib",
+    "src",
+    "!**/__tests__/**"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tracespace/tracespace.git",
+    "directory": "packages/cli"
+  },
+  "keywords": [
+    "pcb",
+    "gerber",
+    "excellon",
+    "drill",
+    "circuit",
+    "hardware",
+    "electronics"
+  ],
+  "contributors": [
+    "Mike Cousins <mike@cousins.io> (https://mike.cousins.io)"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "@tracespace/core": "workspace:*",
+    "yargs": "^17.6.2"
+  },
+  "devDependencies": {
+    "@types/common-prefix": "^1.1.0",
+    "@types/yargs": "^17.0.18"
+  }
+}
